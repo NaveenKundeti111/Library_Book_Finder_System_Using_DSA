@@ -51,7 +51,7 @@ public class LibrarySystem {
         }
     }
 
-    // 1️⃣ Add Book
+    //  Add Book
     static void addBook() {
         System.out.print("Enter Book ID: ");
         int id = sc.nextInt();
@@ -71,7 +71,7 @@ public class LibrarySystem {
         System.out.println("Book added successfully!");
     }
 
-    // 2️⃣ Binary Search by ID
+    //  Binary Search by ID
     static void searchById() {
         System.out.print("Enter Book ID: ");
         int target = sc.nextInt();
@@ -95,7 +95,7 @@ public class LibrarySystem {
         System.out.println("Book not found!");
     }
 
-    // 3️⃣ Linear Search by Title
+    //  Linear Search by Title
     static void searchByTitle() {
         System.out.print("Enter Title: ");
         String title = sc.nextLine();
@@ -110,7 +110,7 @@ public class LibrarySystem {
         System.out.println("Book not found!");
     }
 
-    // 4️⃣ Issue Book
+    //  Issue Book
     static void issueBook() {
         System.out.print("Enter Book ID to issue: ");
         int id = sc.nextInt();
@@ -130,7 +130,7 @@ public class LibrarySystem {
         System.out.println("Book not found!");
     }
 
-    // 5️⃣ Return Book
+    //  Return Book
     static void returnBook() {
         System.out.print("Enter Book ID to return: ");
         int id = sc.nextInt();
@@ -146,7 +146,7 @@ public class LibrarySystem {
         System.out.println("Book not found!");
     }
 
-    // 6️⃣ Display All Books
+    //  Display All Books
     static void displayBooks() {
         if (books.isEmpty()) {
             System.out.println("No books available.");
